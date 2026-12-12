@@ -1,267 +1,481 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Bhumesh Polaswar | Portfolio</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v5.13.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-		<style> 
-		.btn {
-  background-color: DodgerBlue;
-  border: none;
-  color: white;
-  padding: 6px 15px;
-  cursor: pointer;
-  font-size: 10px;
-}
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhumesh Polaswar | Software Engineer & Cloud Microservices Architect</title>
+    <meta name="description" content="Portfolio of Bhumesh Polaswar - Software Engineer specializing in Java, Spring Boot, Microservices, Kafka, Kubernetes, and Spring AI.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            850: '#151e32',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        primary: {
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                        },
+                        accent: {
+                            400: '#34d399',
+                            500: '#10b981',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #090d16;
+            color: #e2e8f0;
+        }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(56, 189, 248, 0.12);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.4);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(14, 165, 233, 0.15);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #34d399 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            background: radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.15) 0%, rgba(9, 13, 22, 0) 70%);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-500/30 selection:text-primary-400">
 
-/* Darker background on mouse-over */
-.btn:hover {
-  background-color: RoyalBlue;
-}
-		</style>
-    </head>
-    <body id="page-top">
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-            <a class="navbar-brand js-scroll-trigger" href="#page-top">
-                <span class="d-block d-lg-none">Menu</span>
-                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/profile.jpg" alt="" /></span>
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="font-mono text-lg font-bold tracking-tight text-white flex items-center gap-2">
+                <span class="text-primary-400">&lt;</span>BP<span class="text-accent-400">/&gt;</span>
             </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#interests">Interests</a></li>
-                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#awards">Awards</a></li>
-                </ul>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-400">
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#skills" class="hover:text-white transition-colors">Tech Stack</a>
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <a href="#education" class="hover:text-white transition-colors">Education</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-primary-500/10 text-primary-400 border border-primary-500/30 hover:bg-primary-500 hover:text-white transition-all">Get in Touch</a>
             </div>
-        </nav>
-        <!-- Page Content-->
-        <div class="container-fluid p-0">
-            <!-- About-->
-            <section class="resume-section" id="about">
-                <div class="resume-section-content">
-                    <h1 class="mb-0">
-                        Bhumesh
-                        <span class="text-primary">Polaswar</span>
-                    </h1>
-                    <div class="subheading mb-5">
-                        Nanded · +91 7218188016·
-                        <a href="mailto:name@email.com">bpolaswar@gmail.com</a>
-                    </div>
-                    <p class="lead mb-5">Completed Master Of Computer Applications(MCA) from University Of Pune. I am experienced in creating Java back-end services using Java, Spring boot and Postgresql and tested it with the help of Altair GraphQL client</p>
-                    <div class="social-icons">
-                        <a class="social-icon" href="https://www.linkedin.com/in/bhumesh-polaswar-322829172/" target=”_blank”><i class="fab fa-linkedin-in"></i></a>
-                        <a class="social-icon" href="https://github.com/bpolaswar/MyPortfolio/blob/master/README.md/" target=”_blank”><i class="fab fa-github"></i></a>
-                        <a class="social-icon" href="https://facebook.com/bhumesh.polaswar/" target=”_blank”><i class="fab fa-facebook-f"></i></a>
-						 <a class="social-icon" href="https://www.hackerrank.com/bpolaswar" target=”_blank”><i class="fab fa-hackerrank"></i></a>
-						 <!-- <a href="https://github.com/bpolaswar/bpolaswar.github.io/raw/master/resume/Resume_BhumeshPolaswar_23_aug.pdf"><button class="btn">Download Resume</button></a> -->
-
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Experience-->
-            <section class="resume-section" id="experience">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Experience</h2>
-					
-					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Software Engineer</h3>
-                            <div class="subheading mb-3"> Cybage Software </div>
-                            <p>Software Engineer here I am using Java,Dropwizard, MyBatis, React.<br>
-							</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">February 2022 - Present</span></div>
-                    </div>
-					
-					 <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Java developer</h3>
-                            <div class="subheading mb-3"> Polyglots.io</div>
-                            <p>Java backend developer here I am using Java,Spring boot, Hibernate, Postgresql and GraphQL for Querying APIs.<br>
-						•	Working in an agile and scrum driven environment, collaborating with cross-functional teams, and delivered results while insisting on higher standards.<br>
-						•	Creating API’s.<br>
-						•	Redesigned components of the back-end to achieve functionality.<br>
-						•	Used Altair GraphQL Client for unit testing of APIs.<br>
-						•	Tech Stack: JAVA, Spring, PostgreSQL and GraphQL.<br>
-
-							</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">January 2021 - February 2022</span></div>
-                    </div>
-                    
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Java developer</h3>
-                            <div class="subheading mb-3">Rssquarz Tech Solutions</div>
-                            <p>Java backend developer here I am using Java,Spring boot, Hibernate and MySQL.<br>
-						•	Working in an agile and scrum driven environment, collaborating with cross-functional teams, and delivered results while insisting on higher standards.<br>
-						•	Update or changes the already existing code to fix bugs.<br>
-						•	Creating RestFul API’s.<br>
-						•	Redesigned components of the back end to achieve functionality.<br>
-						•	Used Postman Client for unit testing of APIs.<br>
-						•	Tech Stack: JAVA, Spring, MySQL.<br>
-
-							</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">June 2020 - January 2021</span></div>
-                    </div>
-                    
-                
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Java developer Intern</h3>
-                            <div class="subheading mb-3">Rssquarz Tech Solutions</div>
-                            <p>Collaboratively working with team for developing real time web app.<br> I have worked on following project:</p>
-				<p>
-					• Project Title:- CRM application<br>
-					• CRM web application  software built on top of Java and Angular.<br>
-					• Designed the user authentication feature to work in sync with the existing
-					  MYSQL database. Used MD5 hashing technique.<br>
-					• Designed POJO Classes for existing tables in database<br>
-					• Worked on redesigning the existing components of the app.<br>
-					• Deployed the app to production on their server.<br>
-
-				</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2019- March 2020  </span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Education-->
-            <section class="resume-section" id="education">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Education</h2>
-                    <div class="d-flex flex-column flex-md-row justify-content-between mb-5">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">University of nanded</h3>
-                            <div class="subheading mb-3">Bachelor of computer Applications</div>
-                            <div>Computer Applications</div>
-                            <p>Percentage: 59.63%</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">June 2012 - June 2015</span></div>
-                    </div>
-                    <div class="d-flex flex-column flex-md-row justify-content-between">
-                        <div class="flex-grow-1">
-                            <h3 class="mb-0">Pune University</h3>
-                            <div class="subheading mb-3">Master of computer applications</div>
-                            <p>GPA: 8.5</p>
-                        </div>
-                        <div class="flex-shrink-0"><span class="text-primary">August 2017 - July 2020</span></div>
-                    </div>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Skills-->
-            <section class="resume-section" id="skills">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Skills</h2>
-                    <div class="subheading mb-3">Programming Languages & Tools</div>
-                    <ul class="list-inline dev-icons">
-					<li class="list-inline-item"><i class="fab fa-java"></i></li>
-					<li class="list-inline-item"><i class="fas fa-database"></i></li>
-					<li class="list-inline-item"><i class="fab fa-github"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-html5"></i></li>
-                        <li class="list-inline-item"><i class="fab fa-css3-alt"></i></li>
-                     
-                    </ul>
-                    <div class="subheading mb-3">Workflow</div>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            RestFul web api creations
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Cross Browser Testing & Debugging
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Cross Functional Teams
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-check"></i></span>
-                            Agile Development & Scrum
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Interests-->
-            <section class="resume-section" id="interests">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Interests</h2>
-                    <p>Apart from being a java developer, I enjoy most of my time learning new things. In the meanwhile i'm learning HTML5, javaScript on sololearn and also cleared Hackerrank Java Skill test on Hackerrank</p>
-                    <p class="mb-0">During my MCA i have also participated in various tech events organised in my college and other colleges.Also won star of the month award in my college, which is one technical event organised in my college.</p><br>
-					 <p class="mb-0">Participated in Hacktoberfest 2020 event, which is the month-long event held in October, to celebrate open source software presented by <a href="https://www.digitalocean.com/" target=”_blank”>DigitalOcean</a>, <a href="https://hacktoberfest.digitalocean.com/intel.pdf" target=”_blank”>Intel </a>and <a href="https://www.dev.to/" target=”_blank”>DEV</a> comunity.
-					 I have completed a challenge and received Hacktoberfest 2020 Badge and T-shirt 
-					 </p>
-                </div>
-            </section>
-            <hr class="m-0" />
-            <!-- Awards-->
-            <section class="resume-section" id="awards">
-                <div class="resume-section-content">
-                    <h2 class="mb-5">Awards & Certifications</h2>
-                    <ul class="fa-ul mb-0">
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Microsoft Technology Associate - MTA
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Python by IBM Certification on Cognitive classes
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Participated in C-Skuffle compition in 2019 at PCCOE,Pune
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Cleared Hackerrank Java Skill Test
-                        </li>
-                        <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Completed Spring Framework With Spring Boot course on udemy.
-                        </li>
-						 <li>
-                            <span class="fa-li"><i class="fas fa-trophy text-warning"></i></span>
-                            Completed Hacktoberfest-2020 Challenge.
-                        </li>
-
-      
-                    </ul>
-                </div>
-				<div style="text-align:center">
-					<a href="https://dev.to/badge/hacktoberfest-2020" target=”_blank”><img src="https://i.ibb.co/Nnk1qCD/Hacktober-Fest2020-Badge.png" alt="Hacktober-Fest2020-Badge" border="0" style="width: 20%;margin: auto;"></a> &nbsp
-					<a href="https://www.youracclaim.com/badges/44f1dc05-c7dd-4abf-98c3-eaf58757f35d/public_url" target=”_blank”><img src="https://i.ibb.co/vZMLv9y/Python-101-Data-Science.png" alt="Python-101-Data-Science" border="0" style="width: 20%;margin: auto;"></a>&nbsp
-					<a href="https://www.youracclaim.com/badges/463e4d7c-a4b0-41c7-aff1-4490b22976b7/public_url" target=”_blank”><img src="https://i.ibb.co/jGfj2rh/mta-database-fundamentals-certified-2018.png" alt="mta-database-fundamentals-certified-2018" border="0" style="width: 20%;margin: auto;"></a>
-				</div>
-            </section>
+            <!-- Mobile menu button -->
+            <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
         </div>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.bundle.min.js"></script>
-        <!-- Third party plugin JS-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-6 py-4 space-y-3 text-sm text-slate-300">
+            <a href="#about" class="block py-1 hover:text-primary-400">About</a>
+            <a href="#skills" class="block py-1 hover:text-primary-400">Tech Stack</a>
+            <a href="#experience" class="block py-1 hover:text-primary-400">Experience</a>
+            <a href="#education" class="block py-1 hover:text-primary-400">Education</a>
+            <a href="#contact" class="block py-1 text-primary-400 font-semibold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 md:pt-44 md:pb-28 hero-glow overflow-hidden">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-xs font-mono text-accent-400 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-accent-400 animate-pulse"></span>
+                    Pune, Maharashtra, India
+                </div>
+                <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
+                    Hi, I'm <span class="gradient-text">Bhumesh Polaswar</span>
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 font-medium mb-6 leading-relaxed">
+                    Software Engineer | Java &amp; Spring Boot | Microservices &bull; Kafka &bull; Kubernetes &bull; Spring AI
+                </p>
+                <p class="text-slate-400 text-base sm:text-lg leading-relaxed mb-10 max-w-2xl">
+                    Building robust, cloud-native custom applications and event-driven microservice architectures. Bridging reliable enterprise backend engineering with next-gen Generative AI capabilities.
+                </p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <a href="#contact" class="px-6 py-3.5 rounded-xl bg-primary-500 hover:bg-primary-600 text-white font-semibold text-sm transition-all shadow-lg shadow-primary-500/25 flex items-center gap-2">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                    <a href="https://www.linkedin.com/in/bhumesh-polaswar-322829172" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-sm transition-all flex items-center gap-2">
+                        <i class="fab fa-linkedin text-primary-400 text-base"></i> LinkedIn Profile
+                    </a>
+                    <a href="#experience" class="px-5 py-3.5 rounded-xl text-slate-400 hover:text-white font-medium text-sm transition-colors flex items-center gap-2">
+                        View Work <i class="fas fa-arrow-down text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Key Highlights Strip -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-10 border-t border-slate-800/80">
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-white">7+ Years</div>
+                    <div class="text-xs sm:text-sm text-slate-400 mt-1">Enterprise Engineering</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-primary-400">Spring Boot</div>
+                    <div class="text-xs sm:text-sm text-slate-400 mt-1">&amp; Microservices Core</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-accent-400">Cloud &amp; K8s</div>
+                    <div class="text-xs sm:text-sm text-slate-400 mt-1">Docker &amp; Orchestration</div>
+                </div>
+                <div>
+                    <div class="text-2xl sm:text-3xl font-bold text-white">Spring AI</div>
+                    <div class="text-xs sm:text-sm text-slate-400 mt-1">GenAI &amp; Copilot Workflows</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-12 gap-12 items-start">
+                <div class="md:col-span-4">
+                    <span class="font-mono text-xs uppercase tracking-widest text-primary-400">01 / Profile</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Engineering Philosophy</h2>
+                </div>
+                <div class="md:col-span-8 glass-card rounded-2xl p-8">
+                    <p class="text-slate-300 leading-relaxed text-base sm:text-lg mb-5">
+                        As a Software Engineer, I focus on building robust custom applications engineered for the cloud. My core foundation centers on <strong class="text-white">Java, Spring Boot, and Apache Kafka</strong> for high-throughput, event-driven microservice architectures, managed and orchestrated through <strong class="text-white">Docker and Kubernetes</strong>.
+                    </p>
+                    <p class="text-slate-300 leading-relaxed text-base sm:text-lg">
+                        In the cloud and custom applications space, I bridge reliable enterprise backend engineering and ERP/integration systems (Oracle Fusion, OIC, WMS) with next-generation AI capabilities—leveraging <strong class="text-accent-400">Spring AI</strong> to bring generative capabilities into microservices and <strong class="text-primary-400">GitHub Copilot</strong> to accelerate delivery velocity, improve code coverage, and focus on high-impact cloud architecture.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certifications -->
+    <section id="skills" class="py-20 bg-slate-950/50 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-12">
+                <span class="font-mono text-xs uppercase tracking-widest text-primary-400">02 / Capabilities</span>
+                <h2 class="text-3xl font-bold text-white mt-2">Technical Stack &amp; Certifications</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <!-- Backend & Microservices -->
+                <div class="glass-card rounded-2xl p-6">
+                    <div class="w-10 h-10 rounded-lg bg-primary-500/10 text-primary-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-server text-lg"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Backend &amp; Event-Driven</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Java</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Spring Boot</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Microservices</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Apache Kafka</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">REST APIs</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Python</span>
+                    </div>
+                </div>
+
+                <!-- Cloud & Enterprise Integration -->
+                <div class="glass-card rounded-2xl p-6">
+                    <div class="w-10 h-10 rounded-lg bg-accent-500/10 text-accent-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-cloud text-lg"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Cloud, DevOps &amp; Enterprise</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Kubernetes</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Docker</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Oracle Integration Cloud (OIC)</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Oracle Fusion (FBDI)</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">WMS Integration</span>
+                    </div>
+                </div>
+
+                <!-- AI Engineering -->
+                <div class="glass-card rounded-2xl p-6">
+                    <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center mb-4">
+                        <i class="fas fa-brain text-lg"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">AI &amp; Modern Tooling</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-purple-300">Spring AI</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-purple-300">Claude API</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-purple-300">GitHub Copilot</span>
+                        <span class="px-3 py-1 rounded-md bg-slate-900 border border-slate-800 text-xs font-mono text-slate-300">Generative AI</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Bar -->
+            <div class="glass-card rounded-2xl p-6 sm:p-8">
+                <h3 class="text-sm font-mono uppercase tracking-wider text-slate-400 mb-5 flex items-center gap-2">
+                    <i class="fas fa-award text-accent-400"></i> Verified Certifications
+                </h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800/80">
+                        <i class="fas fa-check-circle text-accent-400 mt-1"></i>
+                        <div>
+                            <div class="text-sm font-semibold text-white">Building with the Claude API</div>
+                            <div class="text-xs text-slate-400">AI Application Development</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800/80">
+                        <i class="fas fa-check-circle text-accent-400 mt-1"></i>
+                        <div>
+                            <div class="text-sm font-semibold text-white">Spring Framework With Spring Boot</div>
+                            <div class="text-xs text-slate-400">Enterprise Java Architecture</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800/80">
+                        <i class="fas fa-check-circle text-accent-400 mt-1"></i>
+                        <div>
+                            <div class="text-sm font-semibold text-white">Java Skill Test</div>
+                            <div class="text-xs text-slate-400">Core Java Proficiency</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800/80">
+                        <i class="fas fa-check-circle text-accent-400 mt-1"></i>
+                        <div>
+                            <div class="text-sm font-semibold text-white">Python 101</div>
+                            <div class="text-xs text-slate-400">Scripting &amp; Automation</div>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/70 border border-slate-800/80">
+                        <i class="fas fa-check-circle text-accent-400 mt-1"></i>
+                        <div>
+                            <div class="text-sm font-semibold text-white">MTA: Database Fundamentals</div>
+                            <div class="text-xs text-slate-400">Certified 2018</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-14">
+                <span class="font-mono text-xs uppercase tracking-widest text-primary-400">03 / Career</span>
+                <h2 class="text-3xl font-bold text-white mt-2">Work Experience</h2>
+            </div>
+
+            <div class="relative border-l-2 border-slate-800 ml-3 md:ml-6 space-y-12">
+                
+                <!-- Role 1: Capgemini -->
+                <div class="relative pl-8 md:pl-12">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-primary-500 ring-4 ring-slate-950"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-8">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Consultant</h3>
+                                <div class="text-primary-400 font-semibold text-base">Capgemini</div>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-primary-500/10 text-primary-400 font-mono text-xs border border-primary-500/20">
+                                    Mar 2025 – Present
+                                </span>
+                                <div class="text-xs text-slate-400 mt-1">Pune District, Maharashtra, India</div>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-slate-300 text-sm sm:text-base leading-relaxed list-disc list-inside marker:text-primary-400">
+                            <li>Built Spring Boot microservices integrating the Warehouse Management System (WMS) with enterprise platforms and legacy HUW systems.</li>
+                            <li>Automated purchase order creation in Oracle Fusion using the FBDI (File-Based Data Import) process.</li>
+                            <li>Developed Advance Shipment Notice (ASN) integrations using Oracle Integration Cloud (OIC) REST APIs.</li>
+                            <li>Designed and implemented end-to-end invoicing workflows in OIC backed by resilient Spring Boot microservices.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 2: Cybage Software -->
+                <div class="relative pl-8 md:pl-12">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-700 ring-4 ring-slate-950"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-8">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-4">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Software Engineer</h3>
+                                <div class="text-accent-400 font-semibold text-base">Cybage Software</div>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-mono text-xs">
+                                    Feb 2022 – Feb 2025 (3 yrs 1 mo)
+                                </span>
+                                <div class="text-xs text-slate-400 mt-1">Pune District, Maharashtra, India</div>
+                            </div>
+                        </div>
+                        <ul class="space-y-2.5 text-slate-300 text-sm sm:text-base leading-relaxed list-disc list-inside marker:text-accent-400">
+                            <li>Architected technical design documents for complex logic stories and delivered clean, maintainable backend features adhering to strict coding standards.</li>
+                            <li>Managed end-to-end release lifecycles—orchestrating deployments across lower environments, staging verification with Product Owners, and production rollouts.</li>
+                            <li>Conducted thorough peer Pull Request (PR) reviews to enforce code quality, security, and maintainability.</li>
+                            <li>Collaborated across Agile Scrum ceremonies and contributed to frontend stories alongside core backend development.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Role 3: Polyglots Software LLP -->
+                <div class="relative pl-8 md:pl-12">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-700 ring-4 ring-slate-950"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-8">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Web Developer (Java)</h3>
+                                <div class="text-slate-300 font-semibold text-base">Polyglots Software LLP</div>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-mono text-xs">
+                                    Jan 2021 – Feb 2022 (1 yr 2 mos)
+                                </span>
+                                <div class="text-xs text-slate-400 mt-1">Pune Division, Maharashtra, India</div>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base">
+                            Developed scalable Java REST APIs and backend web services supporting business applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Role 4: RSSQUARZ TECH SOLUTIONS -->
+                <div class="relative pl-8 md:pl-12">
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-700 ring-4 ring-slate-950"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-8">
+                        <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Graduate Engineer Trainee</h3>
+                                <div class="text-slate-300 font-semibold text-base">RSSQUARZ Tech Solutions Pvt. Ltd.</div>
+                            </div>
+                            <div class="text-right">
+                                <span class="inline-block px-3 py-1 rounded-full bg-slate-800 text-slate-300 font-mono text-xs">
+                                    Aug 2019 – Jan 2021 (1 yr 6 mos)
+                                </span>
+                                <div class="text-xs text-slate-400 mt-1">Pune / Pimpri-Chinchwad Area</div>
+                            </div>
+                        </div>
+                        <p class="text-slate-300 text-sm sm:text-base">
+                            Java Backend Developer focusing on core enterprise application development, database integration, and server-side business logic.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-slate-950/50 border-t border-slate-900">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="mb-12">
+                <span class="font-mono text-xs uppercase tracking-widest text-primary-400">04 / Academic</span>
+                <h2 class="text-3xl font-bold text-white mt-2">Education</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="glass-card rounded-2xl p-8">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-md bg-primary-500/10 text-primary-400 font-mono text-xs">2017 – 2020</span>
+                        <i class="fas fa-graduation-cap text-slate-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Master of Computer Applications (MCA)</h3>
+                    <p class="text-sm text-primary-400 font-medium mb-3">Computer Programming &amp; Specific Applications</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Audyogik Tantra Shikshan Sanstha's Institute of Industrial and Computer Management and Research (IICMR), Chinchwad, Pune
+                    </p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-8">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-md bg-slate-800 text-slate-300 font-mono text-xs">Bachelor's Degree</span>
+                        <i class="fas fa-university text-slate-500 text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Bachelor of Computer Applications (BCA)</h3>
+                    <p class="text-sm text-accent-400 font-medium mb-3">Computer Science</p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        S.S.B.'s Institute of Technology &amp; Management, V.I.P Road, Nanded
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 border-t border-slate-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <span class="font-mono text-xs uppercase tracking-widest text-primary-400">05 / Connect</span>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4">Let's Build Something Robust</h2>
+            <p class="text-slate-400 max-w-xl mx-auto mb-10 text-base sm:text-lg">
+                Open to discussing cloud-native microservice architectures, Spring Boot &amp; Kafka systems, or AI-powered enterprise integrations.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-4 mb-10 text-left">
+                <a href="mailto:bpolaswar@gmail.com" class="glass-card rounded-xl p-5 flex items-center gap-4 group">
+                    <div class="w-11 h-11 rounded-lg bg-primary-500/10 text-primary-400 flex items-center justify-center group-hover:bg-primary-500 group-hover:text-white transition-colors">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="overflow-hidden">
+                        <div class="text-xs text-slate-400">Email</div>
+                        <div class="text-sm font-semibold text-white truncate">bpolaswar@gmail.com</div>
+                    </div>
+                </a>
+
+                <a href="tel:+917218188016" class="glass-card rounded-xl p-5 flex items-center gap-4 group">
+                    <div class="w-11 h-11 rounded-lg bg-accent-500/10 text-accent-400 flex items-center justify-center group-hover:bg-accent-500 group-hover:text-white transition-colors">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">Phone</div>
+                        <div class="text-sm font-semibold text-white">+91 72181 88016</div>
+                    </div>
+                </a>
+
+                <a href="https://www.linkedin.com/in/bhumesh-polaswar-322829172" target="_blank" rel="noopener noreferrer" class="glass-card rounded-xl p-5 flex items-center gap-4 group">
+                    <div class="w-11 h-11 rounded-lg bg-blue-500/10 text-blue-400 flex items-center justify-center group-hover:bg-blue-500 group-hover:text-white transition-colors">
+                        <i class="fab fa-linkedin-in"></i>
+                    </div>
+                    <div>
+                        <div class="text-xs text-slate-400">LinkedIn</div>
+                        <div class="text-sm font-semibold text-white">bhumesh-polaswar</div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-xs text-slate-500 font-mono">
+                <i class="fas fa-map-marker-alt text-primary-400 mr-1"></i> Nigdi, Pradhikaran, Pune, Maharashtra, India
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-slate-900 text-center text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; <span id="year"></span> Bhumesh Polaswar. All rights reserved.</p>
+            <p class="font-mono text-slate-600">Built for GitHub Pages</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => menu.classList.add('hidden'));
+        });
+    </script>
+</body>
 </html>
